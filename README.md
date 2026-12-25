@@ -3,7 +3,7 @@
 書籍「AI時代のIoT基礎 for Arduino」に掲載したソースコードです。
 
 ## ダウンロード
-右側の「Releases」から、AI時代のIoT基礎_for_Arduino_サンプルソース.zip をダウンロードしてください。
+右側の「Releases」から、ai-iot-kiso-arduino-ed1-print1.zip をダウンロードしてください。
 zipファイルを開くときのパスワードは、本書の「本書の使い方」に記載しています。
 
 ## 利用条件
